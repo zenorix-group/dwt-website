@@ -1,9 +1,6 @@
 import { m } from "motion/react";
 import { RevealImage } from "@/components/RevealImage";
 import { fadeUp, viewportOnce } from "@/lib/motion";
-import { addressLine, company } from "@/data/company";
-import { mailtoUrl, telUrl, whatsappUrl, external } from "@/lib/contact";
-
 /**
  * 03 — About. Asymmetric editorial layout: oversized heading, copy offset to the right,
  * a tall portrait image on the left and a smaller landscape image stepping down on the right.
@@ -34,13 +31,13 @@ export function About() {
         <div className="mt-14 grid grid-cols-1 gap-y-12 lg:mt-20 lg:grid-cols-12 lg:gap-x-6">
           {/* Tall portrait — left */}
           <RevealImage
-            src="/images/about-traveller-800.webp"
-            srcSet="/images/about-traveller-800.webp 800w, /images/about-traveller-1600.webp 1600w"
+            src="/images/about-departures-800.webp"
+            srcSet="/images/about-departures-800.webp 800w, /images/about-departures-1600.webp 1600w"
             sizes="(min-width: 1024px) 40vw, 100vw"
             width={1600}
             height={1067}
-            alt="A traveller waits by the departure lounge window as a plane takes off"
-            position="72% 50%"
+            alt="A traveller with a camera reads the departures board in a busy terminal"
+            position="50% 50%"
             className="aspect-[4/5] lg:col-span-5"
           />
 
@@ -58,49 +55,17 @@ export function About() {
             </m.div>
 
             <RevealImage
-              src="/images/about-landing-800.webp"
-              srcSet="/images/about-landing-800.webp 800w, /images/about-landing-1600.webp 1600w"
+              src="/images/about-gate-800.webp"
+              srcSet="/images/about-gate-800.webp 800w, /images/about-gate-1600.webp 1600w"
               sizes="(min-width: 1024px) 34vw, 100vw"
               width={1600}
               height={1067}
-              alt="An aircraft comes in to land at dusk, runway lights on"
+              alt="A wide-body aircraft parked nose-on at the terminal gate"
               className="mt-14 aspect-[3/2] lg:mt-20 lg:ml-auto lg:w-[82%]"
             />
           </div>
         </div>
 
-        {/* Facts strip — verified information only */}
-        <m.dl
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="show"
-          viewport={viewportOnce}
-          className="mt-16 grid grid-cols-1 border-t border-line sm:grid-cols-3 lg:mt-24"
-        >
-          <div className="border-b border-line py-6 sm:border-b-0 sm:pr-8">
-            <dt className="label text-ink-muted">Office</dt>
-            <dd className="mt-3 text-ink">{addressLine}</dd>
-          </div>
-          <div className="border-b border-line py-6 sm:border-b-0 sm:border-l sm:px-8">
-            <dt className="label text-ink-muted">Call or WhatsApp</dt>
-            <dd className="mt-3 flex flex-wrap gap-x-3">
-              <a href={telUrl()} className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
-                {company.phones.primary.display}
-              </a>
-              <a href={whatsappUrl()} {...external} className="text-brand-600 underline decoration-brand-600/30 underline-offset-4 hover:decoration-brand-600">
-                WhatsApp
-              </a>
-            </dd>
-          </div>
-          <div className="py-6 sm:border-l sm:border-line sm:pl-8">
-            <dt className="label text-ink-muted">Email</dt>
-            <dd className="mt-3">
-              <a href={mailtoUrl("Enquiry from website")} className="break-all text-ink underline decoration-line underline-offset-4 hover:decoration-ink">
-                {company.email}
-              </a>
-            </dd>
-          </div>
-        </m.dl>
       </div>
     </section>
   );

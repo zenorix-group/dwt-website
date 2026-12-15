@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from "react";
 import { m } from "motion/react";
 import { ArrowUpRight, ChevronRight, Phone } from "lucide-react";
 import { Button } from "@/components/Button";
-import { ServiceCard } from "@/components/ServiceCard";
 import { categories, services, type Category } from "@/data/services";
 import { company } from "@/data/company";
 import { external, telUrl, whatsappUrl } from "@/lib/contact";
@@ -13,38 +12,102 @@ import { fadeUp, lineReveal, transition, viewportOnce } from "@/lib/motion";
 function useActiveCategory() {
   const [active, setActive] = useState<string>(categories[0].id);
   useEffect(() => {
-    const els = categories.map((c) => document.getElementById(c.id)).filter((el): el is HTMLElement => !!el);
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
-      { rootMargin: "-40% 0px -55% 0px" },
-    );
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
+    const update = () => {
+      // The active category is the last one whose top has passed the sticky bar (+ a little).
+      const line = 280;
+      let current = categories[0].id;
+      for (const c of categories) {
+        const el = document.getElementById(c.id);
+        if (el && el.getBoundingClientRect().top <= line) current = c.id;
+      }
+      setActive(current);
+    };
+    // Six getBoundingClientRect calls per scroll event: cheap enough to run directly.
+    const onScroll = update;
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, []);
   return active;
 }
 
+const categoryImage: Record<string, { src: string; srcSet: string; position?: string }> = {
+  travel: img("card-wing", 640, 960),
+  visa: img("svc-visa", 800, 1600, "70% 50%"),
+  pilgrimage: img("svc-hajj", 800, 1600),
+  passport: img("card-application", 640, 960),
+  documents: img("card-paperwork", 640, 960),
+  money: img("card-currency", 640, 960),
+};
+function img(key: string, s: number, l: number, position?: string) {
+  return { src: `/images/${key}-${s}.webp`, srcSet: `/images/${key}-${s}.webp ${s}w, /images/${key}-${l}.webp ${l}w`, position };
+}
+
 function CategorySection({ category, index }: { category: Category; index: number }) {
   const items = services.filter((s) => s.category === category.id);
+  const pic = categoryImage[category.id] ?? categoryImage.visa;
+  const flip = index % 2 === 1;
+  const num = String(index + 1).padStart(2, "0");
   return (
-    <section id={category.id} aria-labelledby={`${category.id}-title`} className="scroll-mt-36 border-t border-line py-16 first:border-t-0 lg:py-24">
-      <div className="grid gap-10 lg:grid-cols-12 lg:gap-6">
-        {/* Category intro — sticky beside its cards on desktop */}
-        <div className="lg:col-span-4">
-          <m.div variants={fadeUp} initial="hidden" whileInView="show" viewport={viewportOnce} className="lg:sticky lg:top-40">
-            <p className="label flex items-center gap-3 text-ink-muted">
-              <span className="text-dune-600">{String(index + 1).padStart(2, "0")}</span>
-              <span aria-hidden className="h-px w-8 bg-line" />
-              {items.length} {items.length === 1 ? "service" : "services"}
-            </p>
-            <h2 id={`${category.id}-title`} className="mt-5 text-h3 text-navy-900 lg:text-[2.5rem] lg:leading-tight">
-              {category.title}
-            </h2>
-            <p className="mt-4 max-w-sm text-ink-muted">{category.description}</p>
+    <section
+      id={category.id}
+      aria-labelledby={`${category.id}-title`}
+      className={`scroll-mt-32 py-16 lg:py-24 ${flip ? "bg-white" : ""}`}
+    >
+      <div className="container-content grid gap-10 lg:grid-cols-12 lg:gap-12">
+        {/* Category visual — sticky on desktop, alternating sides */}
+        <div className={`lg:col-span-5 ${flip ? "lg:order-2" : ""}`}>
+          <m.div
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="show"
+            viewport={viewportOnce}
+            className="on-dark relative isolate overflow-hidden rounded-img bg-navy-900 text-white lg:sticky lg:top-40"
+          >
+            <img
+              src={pic.src}
+              srcSet={pic.srcSet}
+              sizes="(min-width: 1024px) 38vw, 92vw"
+              width={960}
+              height={720}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              style={{ objectPosition: pic.position }}
+              className="absolute inset-0 -z-20 size-full object-cover"
+            />
+            <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,rgb(18_22_56/0.92)_0%,rgb(18_22_56/0.3)_55%,rgb(18_22_56/0.55)_100%)]" />
+            <div className="flex aspect-[4/3] flex-col justify-between p-6 sm:aspect-[16/10] sm:p-8 lg:aspect-[4/5]">
+              <div className="flex items-center justify-between">
+                <span className="label text-white/80">{category.label}</span>
+                <span className="text-sm tabular-nums text-white/70">
+                  {items.length} {items.length === 1 ? "service" : "services"}
+                </span>
+              </div>
+              <div>
+                <span aria-hidden className="block text-[4.5rem] leading-none font-semibold text-dune-400/90 lg:text-[6rem]">
+                  {num}
+                </span>
+                <h2 id={`${category.id}-title`} className="mt-3 text-h3 lg:text-[2.5rem] lg:leading-tight">
+                  {category.title}
+                </h2>
+              </div>
+            </div>
+          </m.div>
+        </div>
+
+        {/* Intro + service list */}
+        <div className={`lg:col-span-7 ${flip ? "lg:order-1" : ""} lg:pt-4`}>
+          <m.div variants={fadeUp} initial="hidden" whileInView="show" viewport={viewportOnce}>
+            <p className="max-w-lg text-body-lg text-ink">{category.description}</p>
             <a
               href={whatsappUrl(category.enquiry)}
               {...external}
-              className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-600"
+              className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-brand-600"
             >
               <span className="underline decoration-brand-600/30 underline-offset-4 group-hover:decoration-brand-600">
                 Ask about {category.enquiry}
@@ -52,21 +115,40 @@ function CategorySection({ category, index }: { category: Category; index: numbe
               <ArrowUpRight aria-hidden className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" strokeWidth={1.75} />
             </a>
           </m.div>
-        </div>
 
-        <ul className="grid gap-5 sm:grid-cols-2 lg:col-span-8 lg:gap-6">
-          {items.map((s, i) => (
-            <m.li
-              key={s.id}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={viewportOnce}
-              transition={{ ...transition.base, delay: (i % 2) * 0.06 }}
-            >
-              <ServiceCard service={s} n={services.indexOf(s) + 1} />
-            </m.li>
-          ))}
-        </ul>
+          <ul className="mt-10 border-t border-line">
+            {items.map((s, i) => (
+              <m.li
+                key={s.id}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={viewportOnce}
+                transition={{ ...transition.base, delay: i * 0.04 }}
+                className="border-b border-line"
+              >
+                <a
+                  href={whatsappUrl(s.enquiry)}
+                  {...external}
+                  className="group grid grid-cols-[2.5rem_1fr_auto] items-center gap-4 py-6 transition-colors sm:grid-cols-[3.5rem_1fr_auto] sm:py-7"
+                >
+                  <span className="self-start pt-1 text-sm tabular-nums text-dune-600">
+                    {String(services.indexOf(s) + 1).padStart(2, "0")}
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-xl font-medium text-navy-900 transition-colors group-hover:text-brand-600 sm:text-2xl">
+                      {s.title}
+                    </span>
+                    <span className="mt-1.5 block text-ink-muted">{s.summary}</span>
+                  </span>
+                  <span className="flex size-11 items-center justify-center rounded-full border border-line text-navy-900 transition-all duration-300 group-hover:border-[#25D366] group-hover:bg-[#25D366] group-hover:text-white">
+                    <WhatsAppIcon className="size-4" color="currentColor" />
+                    <span className="sr-only">Enquire on WhatsApp</span>
+                  </span>
+                </a>
+              </m.li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
@@ -185,11 +267,10 @@ export function ServicesPage() {
       </div>
 
       {/* Categories */}
+      {categories.map((c, i) => (
+        <CategorySection key={c.id} category={c} index={i} />
+      ))}
       <div className="container-content pb-16 lg:pb-24">
-        {categories.map((c, i) => (
-          <CategorySection key={c.id} category={c} index={i} />
-        ))}
-
         <p className="max-w-2xl border-t border-line pt-8 text-sm text-ink-muted">
           We help you prepare and submit applications. Visas, passports, certificates and appointment slots are issued by
           the relevant authorities, and decisions and timelines are theirs.

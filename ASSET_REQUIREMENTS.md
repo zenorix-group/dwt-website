@@ -42,8 +42,8 @@ Do not use: poster photos (child at Kaaba, woman with passport, police illustrat
 | ID | Source | Author | Licence | URL | Approved |
 |---|---|---|---|---|---|
 | H-01 (stand-in) | Unsplash `photo-1436491865332-7a61a109cc05` (wing over clouds at sunset) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1436491865332-7a61a109cc05 | Stand-in only |
-| A-01 (stand-in) | Unsplash `photo-1530521954074-e64f6810b32d` (traveller in departure lounge, face not visible) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1530521954074-e64f6810b32d | Stand-in only |
-| A-02 (stand-in) | Unsplash `photo-1556388158-158ea5ccacbd` (aircraft landing at dusk) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1556388158-158ea5ccacbd | Stand-in only |
+| A-01 (stand-in) | Unsplash `photo-1517400508447-f8dd518b86db` (traveller at departures board, face not visible) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1517400508447-f8dd518b86db | Stand-in only (replaced 1530521954074 on 2026-12-15) |
+| A-02 (stand-in) | Unsplash `photo-1569154941061-e231b4725ef1` (unbranded aircraft at terminal gate) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1569154941061-e231b4725ef1 | Stand-in only (replaced 1556388158 on 2026-12-15) |
 | S-01 (stand-in) | Unsplash `photo-1544016768-982d1554f0b9` (jet climbing at dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1544016768-982d1554f0b9 | Stand-in only |
 | S-02 (stand-in) | Unsplash `photo-1521295121783-8a321d551ad2` (desk globe) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1521295121783-8a321d551ad2 | Stand-in only |
 | S-03 (stand-in) | Unsplash `photo-1591604129939-f1efa4d9f7fa` (Masjid an-Nabawi, Madinah, dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1591604129939-f1efa4d9f7fa | Stand-in only — owner to approve |
