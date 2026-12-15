@@ -99,7 +99,7 @@ export function PilgrimBanner() {
         <m.p {...reveal} className="mt-6 max-w-lg text-body-lg text-white/85">
           Travel arrangements and visa assistance for pilgrims. Talk to us on WhatsApp and we will take it from there.
         </m.p>
-        <m.div {...reveal} className="mt-9 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
+        <m.div {...reveal} className="mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-start">
           <Button
             href={whatsappUrl("Hajj and Umrah services")}
             {...external}
@@ -150,7 +150,7 @@ export function DocumentsBanner() {
               </li>
             ))}
           </m.ul>
-          <m.div {...reveal} className="mt-10 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
+          <m.div {...reveal} className="mt-10 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-start">
             <Button
               href={whatsappUrl("passport and document services")}
               {...external}

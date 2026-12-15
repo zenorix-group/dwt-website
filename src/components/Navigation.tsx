@@ -107,7 +107,7 @@ export function Navigation({ page = "home" }: { page?: Page }) {
         className={`container-content relative z-10 flex h-18 items-center justify-between lg:px-14 ${solid ? "" : "on-dark"}`}
       >
         <a href={navHref("home", page)} className="relative z-10 shrink-0" aria-label="Desert World Travel and Tourism, home">
-          <Logo variant={solid ? "navy" : "white"} className="h-10 w-auto lg:h-11" />
+          <Logo variant={solid ? "navy" : "white"} className="h-12 w-auto lg:h-11" />
         </a>
 
         {/* Desktop links */}

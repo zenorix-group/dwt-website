@@ -201,7 +201,7 @@ export function Hero() {
                   }}
                 >
                   <p className="max-w-sm text-body-lg text-white/90">{s.body}</p>
-                  <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap lg:flex-col xl:flex-row">
+                  <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-start lg:flex-col xl:flex-row">
                     <Button
                       href={s.primary.href}
                       {...(s.primary.whatsapp ? external : {})}

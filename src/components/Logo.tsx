@@ -12,8 +12,8 @@ export function Logo({ variant = "navy", className = "h-11 w-auto" }: LogoProps)
     <img
       src={`/brand/dwt-logo-${variant}.svg`}
       alt="Desert World Travel and Tourism"
-      width={1200}
-      height={658}
+      width={640}
+      height={351}
       className={className}
       decoding="async"
     />
