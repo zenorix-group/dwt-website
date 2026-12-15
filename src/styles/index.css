@@ -1,0 +1,133 @@
+@import "@fontsource-variable/manrope";
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   DWT design tokens — see DESIGN_SYSTEM.md
+   ------------------------------------------------------------------ */
+@theme {
+  /* Colour */
+  --color-navy-900: #121638;
+  --color-brand-600: #07549b;
+  --color-brand-700: #054279;
+  --color-paper: #f5f5f2;
+  --color-ink: #171717;
+  --color-ink-muted: #5b5b57;
+  --color-white: #ffffff;
+  --color-dune-400: #c8a47e; /* proposed accent — pending approval; use sparingly */
+  --color-dune-600: #8a6a45; /* dune for text on light backgrounds (4.55:1 on paper) */
+  --color-line: rgb(23 23 23 / 0.12);
+  --color-line-dark: rgb(255 255 255 / 0.16);
+
+  /* Type */
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(2.75rem, 1.2rem + 6.6vw, 7rem);
+  --text-display--line-height: 0.98;
+  --text-display--letter-spacing: -0.035em;
+
+  --text-h2: clamp(2.25rem, 1.5rem + 3.2vw, 4.5rem);
+  --text-h2--line-height: 1.05;
+  --text-h2--letter-spacing: -0.025em;
+
+  --text-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --text-h3--line-height: 1.15;
+  --text-h3--letter-spacing: -0.015em;
+
+  --text-body-lg: clamp(1.125rem, 1.08rem + 0.2vw, 1.25rem);
+  --text-body-lg--line-height: 1.6;
+
+  --text-label: 0.75rem;
+  --text-label--line-height: 1.2;
+  --text-label--letter-spacing: 0.12em;
+
+  /* Layout */
+  --container-content: 82.5rem; /* 1320px */
+  --radius-img: 6px;
+  --radius-frame: 8px;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Breakpoints (defaults kept: sm 640, md 768, lg 1024, xl 1280, 2xl 1536) */
+}
+
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem; /* fixed header offset */
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 1rem;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-600);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .on-dark :focus-visible { outline-color: var(--color-white); }
+
+  ::selection { background: var(--color-brand-600); color: var(--color-white); }
+}
+
+/* ------------------------------------------------------------------
+   Utilities
+   ------------------------------------------------------------------ */
+@utility container-content {
+  width: 100%;
+  max-width: var(--container-content);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  @variant lg { padding-inline: 2.5rem; }
+}
+
+@utility section-y {
+  padding-block: 6rem;
+  @variant lg { padding-block: 8rem; }
+  @variant 2xl { padding-block: 10rem; }
+}
+
+@utility label {
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  letter-spacing: var(--text-label--letter-spacing);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+@utility skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--color-navy-900);
+  color: var(--color-white);
+  font-weight: 600;
+  &:focus { top: 1rem; }
+}
+
+/* Reduced motion: no smooth scroll, no CSS transitions/animations.
+   Motion for React components additionally read useReducedMotion(). */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
