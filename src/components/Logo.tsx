@@ -5,16 +5,15 @@ interface LogoProps {
 
 /**
  * DWT logo — used as supplied, never redrawn.
- * TEMPORARY: files in /public/brand are isolated from company poster artwork.
- * Swap for the official vector files when received (same filenames).
+ * Official logo supplied as DWT LOGO.pdf (one colour); /public/brand holds recoloured copies (navy, white).
  */
 export function Logo({ variant = "navy", className = "h-11 w-auto" }: LogoProps) {
   return (
     <img
       src={`/brand/dwt-logo-${variant}.svg`}
       alt="Desert World Travel and Tourism"
-      width={364}
-      height={186}
+      width={1200}
+      height={658}
       className={className}
       decoding="async"
     />
