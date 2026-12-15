@@ -27,6 +27,33 @@ function ContactRow({ href, icon, label, value, ext }: { href: string; icon: Rea
   );
 }
 
+/** One labelled row holding several WhatsApp numbers, each its own link. */
+function WhatsAppRow({ icon, numbers }: { icon: ReactNode; numbers: { display: string; e164: string }[] }) {
+  return (
+    <li className="border-b border-line-dark">
+      <div className="grid grid-cols-[1.5rem_1fr] items-start gap-x-4 py-4 sm:grid-cols-[1.5rem_8rem_1fr] sm:items-center sm:py-6">
+        <span aria-hidden className="pt-0.5 text-white/50 sm:pt-0">{icon}</span>
+        <span className="label hidden text-white/50 sm:block">WhatsApp</span>
+        <ul className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-10 sm:gap-y-2">
+          {numbers.map((n) => (
+            <li key={n.e164}>
+              <a
+                href={whatsappUrl(undefined, n.e164)}
+                {...external}
+                aria-label={`WhatsApp ${n.display}`}
+                className="group inline-flex items-center gap-3 text-base font-medium transition-colors hover:text-dune-400 sm:text-xl"
+              >
+                {n.display}
+                <ArrowUpRight aria-hidden strokeWidth={1.5} className="size-5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </li>
+  );
+}
+
 /** 08 — Contact + footer. Premium dark navy. No social links (none exist). */
 export function Footer({ page = "home" }: { page?: Page }) {
   const year = new Date().getFullYear();
@@ -63,7 +90,7 @@ export function Footer({ page = "home" }: { page?: Page }) {
             {verifiedSecondaryPhones.map((p) => (
               <ContactRow key={p.e164} href={telUrl(p.e164)} icon={<Phone className={iconCls} strokeWidth={1.5} />} label="Call" value={p.display} />
             ))}
-            <ContactRow href={whatsappUrl()} ext icon={<WhatsAppIcon className={iconCls} />} label="WhatsApp" value={company.whatsapp.display} />
+            <WhatsAppRow icon={<WhatsAppIcon className={iconCls} />} numbers={[company.whatsapp, company.whatsappSecondary]} />
             <ContactRow href={mailtoUrl("Enquiry from website")} icon={<Mail className={iconCls} strokeWidth={1.5} />} label="Email" value={company.email} />
             {company.mapUrl && (
               <ContactRow href={company.mapUrl} ext icon={<MapPin className={iconCls} strokeWidth={1.5} />} label="Directions" value="Open in Maps" />

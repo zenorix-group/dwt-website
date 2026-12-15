@@ -3,8 +3,8 @@ import { company } from "@/data/company";
 const GREETING = "Hello DWT, I'd like to enquire about";
 
 /** WhatsApp click-to-chat link with an optional prefilled message. */
-export function whatsappUrl(topic?: string): string {
-  const base = `https://wa.me/${company.whatsapp.e164}`;
+export function whatsappUrl(topic?: string, e164: string = company.whatsapp.e164): string {
+  const base = `https://wa.me/${e164}`;
   const text = topic ? `${GREETING} ${topic}.` : "Hello DWT, I have an enquiry.";
   return `${base}?text=${encodeURIComponent(text)}`;
 }

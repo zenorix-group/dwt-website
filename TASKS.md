@@ -57,7 +57,7 @@ Status key: ☐ todo · ◐ in progress · ☑ done · ⏸ awaiting approval
 
 ## Open items / blockers
 1. Original logo files (SVG/transparent PNG) — owner
-2. Confirm secondary phones +91 90741 19311 and +91 81291 63713
+2. Confirm secondary phone +91 90741 19311 (+91 81291 63713 is now a confirmed second WhatsApp number)
 3. Confirm WhatsApp is active on +91 85906 69614
 4. Google Maps link
 5. Real tour packages (or approval to ship enquiry-led)

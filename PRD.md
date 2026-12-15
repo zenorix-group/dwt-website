@@ -10,7 +10,7 @@ A two-page (home + /services/ catalogue, added on owner request 2026-12-15), Eng
 | Address | Welcome Plaza, Nellipuzha, Mannarkkad, Kerala, India | Confirmed (posters omit "Kerala, India"; brief supplies it) |
 | Primary phone | +91 85906 69614 | Confirmed (appears on every poster) |
 | Secondary phone A | +91 90741 19311 | **Needs confirmation** (4 posters) |
-| Secondary phone B | +91 81291 63713 | **Needs confirmation** (3 posters; also listed with the primary on the others) |
+| Secondary phone B | +91 81291 63713 | Owner confirmed (2026-12-15) as a second WhatsApp number; shown in the footer as WhatsApp only, not as a call line |
 | Email | desertworld1310@gmail.com | Confirmed |
 | WhatsApp | +91 99618 56581 | Confirmed by owner (separate from primary phone) |
 | Map link | — | Missing |

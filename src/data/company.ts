@@ -53,6 +53,13 @@ export const company = {
     verified: true,
   },
 
+  /** Second WhatsApp number. Supplied by the owner on 2026-12-15 for WhatsApp use only (not published as a call line). */
+  whatsappSecondary: {
+    display: "+91 81291 63713",
+    e164: "918129163713",
+    verified: true,
+  },
+
   /** Google Maps link. Missing — leave null until supplied and verified. */
   mapUrl: null as string | null,
 
