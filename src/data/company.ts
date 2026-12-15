@@ -46,10 +46,11 @@ export const company = {
     ] satisfies Phone[],
   },
 
-  /** WhatsApp number. Assumed to be the primary line — awaiting confirmation. */
+  /** WhatsApp number. Confirmed by owner (separate from the primary phone line). */
   whatsapp: {
-    e164: "918590669614",
-    verified: false,
+    display: "+91 99618 56581",
+    e164: "919961856581",
+    verified: true,
   },
 
   /** Google Maps link. Missing — leave null until supplied and verified. */

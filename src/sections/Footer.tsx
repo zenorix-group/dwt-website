@@ -33,7 +33,8 @@ export function Footer({ page = "home" }: { page?: Page }) {
   const iconCls = "size-5";
 
   return (
-    <footer id="contact" aria-labelledby="contact-title" className="on-dark bg-navy-900 text-white">
+    <footer id="contact" aria-labelledby="contact-title" className="on-dark relative isolate overflow-hidden bg-navy-900 text-white">
+      <div aria-hidden className="pattern-gold absolute inset-0 -z-10 opacity-[0.06] [mask-image:linear-gradient(to_bottom,transparent,black_60%)]" />
       <div className="container-content py-14 sm:section-y">
         <div className="grid gap-8 sm:gap-14 lg:grid-cols-12 lg:gap-6">
           <div className="lg:col-span-5">
@@ -62,7 +63,7 @@ export function Footer({ page = "home" }: { page?: Page }) {
             {verifiedSecondaryPhones.map((p) => (
               <ContactRow key={p.e164} href={telUrl(p.e164)} icon={<Phone className={iconCls} strokeWidth={1.5} />} label="Call" value={p.display} />
             ))}
-            <ContactRow href={whatsappUrl()} ext icon={<WhatsAppIcon className={iconCls} />} label="WhatsApp" value={company.phones.primary.display} />
+            <ContactRow href={whatsappUrl()} ext icon={<WhatsAppIcon className={iconCls} />} label="WhatsApp" value={company.whatsapp.display} />
             <ContactRow href={mailtoUrl("Enquiry from website")} icon={<Mail className={iconCls} strokeWidth={1.5} />} label="Email" value={company.email} />
             {company.mapUrl && (
               <ContactRow href={company.mapUrl} ext icon={<MapPin className={iconCls} strokeWidth={1.5} />} label="Directions" value="Open in Maps" />

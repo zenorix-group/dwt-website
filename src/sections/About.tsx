@@ -13,7 +13,6 @@ export function About() {
       <div className="container-content">
         <m.p variants={fadeUp} initial="hidden" whileInView="show" viewport={viewportOnce} className="label flex items-center gap-3 text-ink-muted">
           <span className="text-dune-600">01</span>
-          <span aria-hidden className="h-px w-8 bg-line" />
           About DWT
         </m.p>
 
@@ -31,12 +30,12 @@ export function About() {
         <div className="mt-14 grid grid-cols-1 gap-y-12 lg:mt-20 lg:grid-cols-12 lg:gap-x-6">
           {/* Tall portrait — left */}
           <RevealImage
-            src="/images/about-departures-800.webp"
-            srcSet="/images/about-departures-800.webp 800w, /images/about-departures-1600.webp 1600w"
+            src="/images/about-burj-800.webp"
+            srcSet="/images/about-burj-800.webp 800w, /images/about-burj-1600.webp 1600w"
             sizes="(min-width: 1024px) 40vw, 100vw"
             width={1600}
-            height={1067}
-            alt="A traveller with a camera reads the departures board in a busy terminal"
+            height={2000}
+            alt="Looking up at the Burj Khalifa, lit against the night sky"
             position="50% 50%"
             className="aspect-[4/5] lg:col-span-5"
           />

@@ -41,22 +41,29 @@ Do not use: poster photos (child at Kaaba, woman with passport, police illustrat
 ## D. Licence log (fill during Phase 3)
 | ID | Source | Author | Licence | URL | Approved |
 |---|---|---|---|---|---|
-| H-01 (stand-in) | Unsplash `photo-1436491865332-7a61a109cc05` (wing over clouds at sunset) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1436491865332-7a61a109cc05 | Stand-in only |
-| A-01 (stand-in) | Unsplash `photo-1517400508447-f8dd518b86db` (traveller at departures board, face not visible) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1517400508447-f8dd518b86db | Stand-in only (replaced 1530521954074 on 2026-12-15) |
-| A-02 (stand-in) | Unsplash `photo-1569154941061-e231b4725ef1` (unbranded aircraft at terminal gate) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1569154941061-e231b4725ef1 | Stand-in only (replaced 1556388158 on 2026-12-15) |
-| S-01 (stand-in) | Unsplash `photo-1544016768-982d1554f0b9` (jet climbing at dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1544016768-982d1554f0b9 | Stand-in only |
-| S-02 (stand-in) | Unsplash `photo-1521295121783-8a321d551ad2` (desk globe) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1521295121783-8a321d551ad2 | Stand-in only |
-| S-03 (stand-in) | Unsplash `photo-1591604129939-f1efa4d9f7fa` (Masjid an-Nabawi, Madinah, dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1591604129939-f1efa4d9f7fa | Stand-in only — owner to approve |
-| T-01 (stand-in) | Unsplash `photo-1507525428034-b723cf961d3e` (beach at sunset) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1507525428034-b723cf961d3e | Stand-in only |
-| T-02 (stand-in) | Unsplash `photo-1464822759023-fed622ff2c3b` (mountains, forest) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1464822759023-fed622ff2c3b | Stand-in only |
-| T-03 (stand-in) | Unsplash `photo-1451337516015-6b6e9a44a8a3` (road through green hills) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1451337516015-6b6e9a44a8a3 | Stand-in only |
-| C-01 (stand-in) | Unsplash `photo-1473580044384-7ba9967e16a0` (desert dunes, footprints) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1473580044384-7ba9967e16a0 | Stand-in only |
-| Card: train (stand-in) | Unsplash `photo-1532105956626-9569c03602f6` (station concourse) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1532105956626-9569c03602f6 | Stand-in only |
-| Card: bus (stand-in) | Unsplash `photo-1544620347-c4fd4a3d5957` (coach at dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1544620347-c4fd4a3d5957 | Stand-in only |
-| Card: wing (stand-in) | Unsplash `photo-1517479149777-5f3b1511d5ad` (wing at sunrise) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1517479149777-5f3b1511d5ad | Stand-in only |
-| Card: signing (stand-in) | Unsplash `photo-1450101499163-c8848c66ca85` (hand signing document) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1450101499163-c8848c66ca85 | Stand-in only |
-| Card: paperwork (stand-in) | Unsplash `photo-1554224155-6726b3ff858f` (forms on desk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1554224155-6726b3ff858f | Stand-in only |
-| Card: application (stand-in) | Unsplash `photo-1586282391129-76a6df230234` (application clipboard) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1586282391129-76a6df230234 | Stand-in only |
+| H-01 hero slide 2 (stand-in) | Unsplash `photo-1539612793508-4539a972242b` (wing above clouds, golden hour) and `photo-1729350038150-495c628bd695` (portrait crop) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1639616347414-b7904572cb49 | Stand-in; replaced 2026-12-15 |
+| A-01 about, first image (stand-in) | Unsplash `photo-1510665724063-f77a01074aa2` (Burj Khalifa at night, low angle) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1510665724063-f77a01074aa2 | Stand-in; replaced terminal photo 2026-12-15 |
+| A-02 about gate (stand-in) | Unsplash `photo-1758531491352-7887c1fe45b3` (aircraft at gate window) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1758531491352-7887c1fe45b3 | Stand-in |
+| About traveller (stand-in) | Unsplash `photo-1547378352-6b09c0a74c8d` (silhouette with luggage) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1547378352-6b09c0a74c8d | Stand-in |
+| S-01 flights tile (stand-in) | Unsplash `photo-1732091562152-225151ce292f` (wing over ocean) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1732091562152-225151ce292f | Stand-in |
+| S-02 visa tile (stand-in) | Unsplash `photo-1655722725332-9925c96dd627` (passport with visa stamps) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1655722725332-9925c96dd627 | Stand-in |
+| S-03 Hajj tile and hero slide 3 (stand-in) | Unsplash `photo-1646424857576-2a66db82a65c` (green dome and minarets, Madinah) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1646424857576-2a66db82a65c | Stand-in, owner to approve |
+| C-01 CTA (stand-in) | Unsplash `photo-1650556443811-4f515ca1b1f9` (desert dunes) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1650556443811-4f515ca1b1f9 | Stand-in |
+| Card: train | Unsplash `photo-1708053611310-80959cee39cc` (bullet train at platform) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1708053611310-80959cee39cc | Stand-in |
+| Card: bus | Unsplash `photo-1759882608768-168d4c3a91c2` (coach) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1759882608768-168d4c3a91c2 | Stand-in |
+| Card: wing | Unsplash `photo-1702341562779-d115413d244d` (wing at dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1702341562779-d115413d244d | Stand-in |
+| Card: currency | Unsplash `photo-1580519542036-c47de6196ba5` (international banknotes) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1580519542036-c47de6196ba5 | Stand-in |
+| Card: kaaba | Unsplash `photo-1592326871020-04f58c1a52f3` (Makkah, pilgrims and clock tower) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1592326871020-04f58c1a52f3 | Stand-in, owner to approve |
+| Card: signing | Unsplash `photo-1643224781823-5a6ed8e0835c` (hand signing) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1643224781823-5a6ed8e0835c | Stand-in |
+| Card: paperwork | Unsplash `photo-1763729805496-b5dbf7f00c79` (hands signing a document) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1763729805496-b5dbf7f00c79 | Stand-in |
+| Card: application | Unsplash `photo-1530469525856-cf37954301f7` (passport, airplane window) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1530469525856-cf37954301f7 | Stand-in |
+| Banner UAE (stand-in) | Unsplash `photo-1634007626524-f47fa37810a7` (Burj Khalifa and highways at dusk) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1634007626524-f47fa37810a7 | Stand-in, added 2026-12-15 |
+| Banner Hajj & Umrah (stand-in) | Unsplash `photo-1580418827493-f2b22c0a76cb` (Kaaba and pilgrims, Makkah) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1580418827493-f2b22c0a76cb | Stand-in, owner to approve |
+| Banner documents (stand-in) | Unsplash `photo-1643224781823-5a6ed8e0835c` (hands completing a form) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1643224781823-5a6ed8e0835c | Stand-in |
+| T-01 (stand-in) | Unsplash `photo-1518684079-3c830dcef090` (aerial, sail-shaped hotel on coast) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1518684079-3c830dcef090 | Stand-in only (replaced beach 2026-12-15) |
+| T-02 (stand-in) | Unsplash `photo-1520250497591-112f2f40a3f4` (resort pool, palms) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1520250497591-112f2f40a3f4 | Stand-in only (replaced mountains 2026-12-15) |
+| T-03 (stand-in) | Unsplash `photo-1512632578888-169bbbc64f33` (grand mosque at dusk, reflection) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1512632578888-169bbbc64f33 | Stand-in only (replaced road 2026-12-15) |
+| Hero slide 1: UAE (stand-in) | Unsplash `photo-1652707228067-25672fa0b082` (Dubai at dusk, light trails) | Verify on Unsplash page | Unsplash Licence | https://unsplash.com/photos/photo-1652707228067-25672fa0b082 | Stand-in; replaced 2026-12-15 |
 | Card: Kaaba (stand-in) | Unsplash `photo-1580418827493-f2b22c0a76cb` (Masjid al-Haram, wide) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1580418827493-f2b22c0a76cb | Stand-in only — owner to approve |
 | Card: currency (stand-in) | Unsplash `photo-1580519542036-c47de6196ba5` (mixed world banknotes) | Verify | Unsplash Licence | https://unsplash.com/photos/photo-1580519542036-c47de6196ba5 | Stand-in only |
 | Logo (stand-in) | Isolated from poster 15.48.06 via SVG luminance filter; letterforms untouched | DWT | Company-owned | `public/brand/` | **Temporary — replace with official vector** |

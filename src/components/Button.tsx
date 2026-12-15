@@ -11,10 +11,10 @@ interface ButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
 }
 
 const tones: Record<Tone, string> = {
-  light: "bg-white text-navy-900 hover:bg-paper",
-  brand: "bg-brand-600 text-white hover:bg-brand-700",
-  "outline-light": "border border-white/60 text-white hover:border-white hover:bg-white/10",
-  "outline-dark": "border border-ink/25 text-ink hover:border-ink",
+  light: "bg-white text-navy-900 [--fill:var(--color-brand-600)] [--fill-text:#fff]",
+  brand: "bg-brand-600 text-white [--fill:var(--color-navy-900)] [--fill-text:#fff]",
+  "outline-light": "border border-white/60 text-white hover:border-white [--fill:#fff] [--fill-text:var(--color-navy-900)]",
+  "outline-dark": "border border-ink/25 text-ink hover:border-navy-900 [--fill:var(--color-navy-900)] [--fill-text:#fff]",
 };
 
 const sizes = {
@@ -34,7 +34,7 @@ export function Button({ tone = "brand", size = "md", icon, className = "", chil
     ) : null;
   return (
     <a
-      className={`group inline-flex items-center justify-center gap-2.5 rounded-full font-semibold whitespace-nowrap transition-colors duration-150 ${tones[tone]} ${sizes[size]} ${className}`}
+      className={`btn-fill group inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full font-semibold whitespace-nowrap ${tones[tone]} ${sizes[size]} ${className}`}
       {...rest}
     >
       {lead}

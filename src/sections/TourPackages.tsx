@@ -14,7 +14,8 @@ import { fadeUp, viewportOnce } from "@/lib/motion";
  */
 export function TourPackages() {
   return (
-    <section id="packages" aria-labelledby="packages-title" className="on-dark section-y bg-navy-900 text-white">
+    <section id="packages" aria-labelledby="packages-title" className="on-dark section-y relative isolate overflow-hidden bg-navy-900 text-white">
+      <div aria-hidden className="pattern-gold absolute inset-0 -z-10 opacity-[0.07] [mask-image:linear-gradient(to_right,black,transparent_70%)]" />
       <div className="container-content grid gap-16 lg:grid-cols-12 lg:gap-x-16 lg:gap-y-6">
         {/* Copy */}
         <div className="flex flex-col lg:col-span-5 lg:py-10">
@@ -50,34 +51,34 @@ export function TourPackages() {
         {/* Mosaic: tall left, two stepped panels right */}
         <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-7 lg:gap-6">
           <RevealImage
-            src="/images/tour-beach-800.webp"
-            srcSet="/images/tour-beach-800.webp 800w, /images/tour-beach-1600.webp 1600w"
+            src="/images/tour-burj-800.webp"
+            srcSet="/images/tour-burj-800.webp 800w, /images/tour-burj-1600.webp 1600w"
             sizes="(min-width: 1024px) 28vw, 50vw"
             width={1600}
-            height={1064}
-            alt="Waves running up a sandy beach at sunset"
-            position="40% 50%"
+            height={2400}
+            alt="Aerial view of a sail-shaped hotel on its own island off a turquoise coast"
+            position="50% 45%"
             cover="bg-navy-900"
             className="row-span-2 aspect-[3/5] sm:aspect-[3/4.4]"
           />
           <RevealImage
-            src="/images/tour-mountains-800.webp"
-            srcSet="/images/tour-mountains-800.webp 800w, /images/tour-mountains-1600.webp 1600w"
+            src="/images/tour-resort-800.webp"
+            srcSet="/images/tour-resort-800.webp 800w, /images/tour-resort-1600.webp 1600w"
             sizes="(min-width: 1024px) 28vw, 50vw"
             width={1600}
             height={1067}
-            alt="Snow-capped mountains above a forested valley"
+            alt="A turquoise resort pool surrounded by palms and green hills"
             cover="bg-navy-900"
             className="mt-12 aspect-[4/5] lg:mt-20"
           />
           <RevealImage
-            src="/images/tour-road-800.webp"
-            srcSet="/images/tour-road-800.webp 800w, /images/tour-road-1600.webp 1600w"
+            src="/images/tour-mosque-800.webp"
+            srcSet="/images/tour-mosque-800.webp 800w, /images/tour-mosque-1600.webp 1600w"
             sizes="(min-width: 1024px) 28vw, 50vw"
             width={1600}
             height={1200}
-            alt="A narrow road winding through green hills"
-            position="30% 50%"
+            alt="A grand white mosque lit at dusk, reflected in still water"
+            position="50% 50%"
             cover="bg-navy-900"
             className="aspect-[4/3]"
           />

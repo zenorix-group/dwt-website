@@ -154,7 +154,7 @@ export function Services() {
           <div className="mt-12 flex flex-col items-center gap-4 text-center">
             <a
               href="/services/"
-              className="group inline-flex h-14 items-center gap-3 rounded-full bg-navy-900 px-8 text-base font-semibold text-white transition-colors hover:bg-brand-600"
+              className="btn-fill group inline-flex h-14 items-center gap-3 rounded-full bg-navy-900 px-8 text-base font-semibold text-white [--fill:var(--color-brand-600)] [--fill-text:#fff]"
             >
               View all services
               <ArrowRight aria-hidden className="size-4 transition-transform duration-200 group-hover:translate-x-1" strokeWidth={1.75} />

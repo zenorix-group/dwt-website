@@ -1,5 +1,6 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/sections/Hero";
+import { DocumentsBanner, PilgrimBanner, UaeBanner } from "@/sections/Banners";
 import { About } from "@/sections/About";
 import { Services } from "@/sections/Services";
 import { TourPackages } from "@/sections/TourPackages";
@@ -28,8 +29,11 @@ export default function App({ page }: { page: Page }) {
         ) : (
           <>
             <Hero />
+            <UaeBanner />
             <About />
             <Services />
+            <PilgrimBanner />
+            <DocumentsBanner />
             <TourPackages />
             <Faq />
           </>

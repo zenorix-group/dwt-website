@@ -30,18 +30,18 @@ export interface Category {
 
 export const categories: Category[] = [
   {
+    id: "visa",
+    label: "Visa",
+    title: "Visa & emigration",
+    description: "UAE visit visas, visa stamping, Saudi VFS appointments and emigration paperwork.",
+    enquiry: "visa and emigration services",
+  },
+  {
     id: "travel",
     label: "Travel",
     title: "Travel & ticketing",
     description: "Flights, trains and buses booked with you, and tour packages planned around your dates.",
     enquiry: "travel and ticketing",
-  },
-  {
-    id: "visa",
-    label: "Visa",
-    title: "Visa & emigration",
-    description: "Visiting visas, visa stamping, Saudi VFS appointments and emigration paperwork.",
-    enquiry: "visa and emigration services",
   },
   {
     id: "pilgrimage",
@@ -76,21 +76,21 @@ export const categories: Category[] = [
 export const categoryLabel = Object.fromEntries(categories.map((c) => [c.id, c.label])) as Record<ServiceCategory, string>;
 
 /** Six services previewed on the home page, chosen to show the range across categories. */
-export const previewServiceIds = ["train", "saudi-vfs", "passport-tatkal", "pcc", "attest-education", "money-exchange"];
+export const previewServiceIds = ["visiting-visa", "train", "saudi-vfs", "passport-tatkal", "pcc", "attest-education"];
 
 export const services: Service[] = [
+  // Visa & emigration
+  { id: "visiting-visa", category: "visa", title: "UAE visit visa", summary: "Help preparing and submitting UAE visit visa applications.", enquiry: "a UAE visit visa" },
+  { id: "visa-stamping", category: "visa", title: "Visa stamping", summary: "Support with the visa stamping process.", enquiry: "visa stamping" },
+  { id: "saudi-vfs", category: "visa", title: "Saudi VFS appointment assistance", summary: "Help booking your Saudi VFS appointment.", enquiry: "Saudi VFS appointment assistance" },
+  { id: "emigration", category: "visa", title: "Emigration services", summary: "Support with emigration paperwork.", enquiry: "emigration services" },
+
   // Travel & ticketing
   { id: "flights-international", category: "travel", title: "International flight tickets", summary: "Tickets on international routes, one-way or return.", enquiry: "international flight tickets" },
   { id: "flights-domestic", category: "travel", title: "Domestic flight tickets", summary: "Flights within India.", enquiry: "domestic flight tickets" },
   { id: "train", category: "travel", title: "Train tickets", summary: "Rail bookings across India.", enquiry: "train tickets" },
   { id: "bus", category: "travel", title: "Bus tickets", summary: "Intercity bus bookings.", enquiry: "bus tickets" },
   { id: "tour-packages", category: "travel", title: "Tour packages", summary: "Trips planned around your dates and plans.", enquiry: "tour packages" },
-
-  // Visa & emigration
-  { id: "visiting-visa", category: "visa", title: "Visiting visa", summary: "Help preparing and submitting visit visa applications.", enquiry: "a visiting visa" },
-  { id: "visa-stamping", category: "visa", title: "Visa stamping", summary: "Support with the visa stamping process.", enquiry: "visa stamping" },
-  { id: "saudi-vfs", category: "visa", title: "Saudi VFS appointment assistance", summary: "Help booking your Saudi VFS appointment.", enquiry: "Saudi VFS appointment assistance" },
-  { id: "emigration", category: "visa", title: "Emigration services", summary: "Support with emigration paperwork.", enquiry: "emigration services" },
 
   // Hajj & Umrah
   { id: "hajj", category: "pilgrimage", title: "Hajj services", summary: "Arrangements for Hajj travel.", enquiry: "Hajj services" },
@@ -131,20 +131,20 @@ export interface FeaturedService {
 
 export const featured: FeaturedService[] = [
   {
+    id: "visa-passport",
+    title: "Visa & passport",
+    description: "UAE visit visas, applications, appointments and renewals, with the paperwork checked before it goes in.",
+    includes: ["visiting-visa", "visa-stamping", "saudi-vfs", "emigration", "passport-appointment", "passport-new", "passport-child", "passport-tatkal", "passport-lost", "passport-renewal", "passport-normal", "passport-name-change"],
+    enquiry: "visa and passport services",
+    image: "S-02",
+  },
+  {
     id: "flights",
     title: "Flight tickets",
     description: "International and domestic flights, booked with you over the phone or on WhatsApp.",
     includes: ["flights-international", "flights-domestic"],
     enquiry: "flight tickets",
     image: "S-01",
-  },
-  {
-    id: "visa-passport",
-    title: "Visa & passport",
-    description: "Applications, appointments and renewals, with the paperwork checked before it goes in.",
-    includes: ["visiting-visa", "visa-stamping", "saudi-vfs", "emigration", "passport-appointment", "passport-new", "passport-child", "passport-tatkal", "passport-lost", "passport-renewal", "passport-normal", "passport-name-change"],
-    enquiry: "visa and passport services",
-    image: "S-02",
   },
   {
     id: "hajj-umrah",

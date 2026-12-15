@@ -23,7 +23,7 @@ export function WhatsAppFloat() {
       aria-label="Chat with DWT on WhatsApp"
       tabIndex={shown ? 0 : -1}
       aria-hidden={!shown}
-      className={`group fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex size-14 items-center justify-center rounded-full bg-[#25D366] shadow-[0_12px_28px_-8px_rgb(18_22_56/0.45)] transition-[opacity,transform] duration-300 ease-out-expo hover:scale-105 focus-visible:outline-offset-4 sm:right-6 sm:bottom-6 sm:size-16 motion-reduce:transition-none ${
+      className={`btn-fill group fixed right-4 bottom-[max(1rem,env(safe-area-inset-bottom))] z-40 flex size-14 items-center justify-center rounded-full bg-[#25D366] [--fill:#128c4a] shadow-[0_12px_28px_-8px_rgb(18_22_56/0.45)] transition-[opacity,transform] duration-300 ease-out-expo hover:scale-105 focus-visible:outline-offset-4 sm:right-6 sm:bottom-6 sm:size-16 motion-reduce:transition-none ${
         shown ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-4 opacity-0"
       }`}
     >

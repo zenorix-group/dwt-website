@@ -31,7 +31,10 @@ export function Cta() {
           style={{ y }}
           className="absolute -inset-y-12 inset-x-0 -z-20 h-[calc(100%+6rem)] w-full object-cover object-[50%_60%]"
         />
-        <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgb(18_22_56/0.42)_0%,rgb(18_22_56/0.62)_100%)]" />
+        <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgb(10_10_20/0.4)_0%,rgb(10_10_20/0.62)_100%)]" />
+
+        <div aria-hidden className="pattern-gold absolute inset-0 -z-10 opacity-[0.12] [mask-image:radial-gradient(ellipse_at_center,transparent_25%,black_100%)]" />
+        <div aria-hidden className="pointer-events-none absolute inset-3 border border-white/30 lg:inset-5" />
 
         <m.div
           variants={fadeUp}

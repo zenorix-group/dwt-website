@@ -12,7 +12,7 @@ A two-page (home + /services/ catalogue, added on owner request 2026-12-15), Eng
 | Secondary phone A | +91 90741 19311 | **Needs confirmation** (4 posters) |
 | Secondary phone B | +91 81291 63713 | **Needs confirmation** (3 posters; also listed with the primary on the others) |
 | Email | desertworld1310@gmail.com | Confirmed |
-| WhatsApp | Assumed = +91 85906 69614 | **Needs confirmation** that this number is on WhatsApp |
+| WhatsApp | +91 99618 56581 | Confirmed by owner (separate from primary phone) |
 | Map link | — | Missing |
 | Social media | None | Do not add |
 
@@ -31,7 +31,7 @@ Backend, database, admin, auth, payment gateway, live booking, blog, multi-langu
 
 ## 5. Functional requirements
 - Sticky/overlaid nav with smooth anchor scrolling, scroll-offset for fixed header, active-section highlight, mobile full-screen menu (focus-trapped, Esc closes).
-- Every service has a WhatsApp enquiry link with a prefilled message: `https://wa.me/918590669614?text=<encoded>`, e.g. "Hello DWT, I'd like to enquire about Umrah visa assistance."
+- Every service has a WhatsApp enquiry link with a prefilled message: `https://wa.me/919961856581?text=<encoded>`, e.g. "Hello DWT, I'd like to enquire about Umrah visa assistance."
 - `tel:+918590669614`, `mailto:desertworld1310@gmail.com?subject=…`.
 - FAQ: accessible accordion (button + `aria-expanded` + `aria-controls`, region panels, keyboard operable).
 - SEO: title, description, canonical, Open Graph + Twitter card, `LocalBusiness`/`TravelAgency` JSON-LD with verified data only (no geo/hours/rating/sameAs until verified).

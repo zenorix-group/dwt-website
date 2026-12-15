@@ -25,6 +25,7 @@ Status key: ☐ todo · ◐ in progress · ☑ done · ⏸ awaiting approval
 ## Phase 3 — Sections (each requires approval before the next is "frozen")
 - ☑ 01 Navigation + mobile menu — APPROVED, frozen (logo file swap allowed)
 - ☑ 02 Hero — APPROVED, frozen (photo swap allowed)
+  - Revised on owner request (2026-12-15): full-width 3-slide banner slider, slide 1 = UAE visit visa (WhatsApp enquiry); UAE visit visa also first in services
 - ☑ 03 About — APPROVED, frozen
 - ☑ 04 Services (feature trio + filterable index of all 27) — APPROVED, frozen
   - Revised on owner request: index is now a card grid showing 6, with "View all services (n)" / "Show fewer"
@@ -34,6 +35,10 @@ Status key: ☐ todo · ◐ in progress · ☑ done · ⏸ awaiting approval
 - ☑ 07 CTA — APPROVED, frozen
 - ☑ 08 Contact + Footer — APPROVED, frozen
 - ◐ Photography: stand-ins (WebP) in place for every slot (licence log); final selection pending
+
+- ☑ Premium Arabic direction (owner request 2026-12-15): layout, imagery and geometric ornament only; brand colours and Manrope kept; English only
+
+- ☑ Home banners (owner request 2026-12-15): UAE visit visa split banner under hero, Hajj & Umrah full-photo banner, passports and paperwork split banner; water-fill hover on all buttons
 
 ## Phase 4 — QA & polish ⏸ (awaiting review)
 - ☑ Performance: LazyMotion + `m` with async `domAnimation` (critical JS 122 → 102 KB gzip); build-time prerender (`scripts/prerender.mjs`) + hydration

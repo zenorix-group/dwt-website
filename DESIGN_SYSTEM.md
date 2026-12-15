@@ -64,3 +64,10 @@ AA contrast, focus-visible, skip link, 44px touch targets, landmarks, one `<h1>`
 
 ## 11. Logo usage
 Use supplied logo as-is: lowercase "dwt" wordmark + "Desert World Travel And Tourism" lockup. Variants required: white (dark backgrounds), navy (light). Clear space = height of the "w". Min width 96px. Never recolour outside the supplied palette, stretch, outline or add effects. Posters show the logo in white, blue, navy and brown — **navy and white** only on site. (See ASSET_REQUIREMENTS: original vector needed.)
+
+
+## 12. Premium Arabic direction — layout and imagery only (owner, 2026-12-15; audience: Dubai / UAE)
+- Brand colours, Manrope and the original tokens are unchanged. The direction applies to layout, imagery and ornament only.
+- Motif: eight-pointed-star lattice (`pattern-gold` utility, white line-work, low opacity, masked), thin white hairline frames on the hero and CTA, star glyph in section labels. Decorative only. No arches or radii on images (≤8px rule stands). No Arabic script.
+- Overlays on photography are neutral near-black, not blue, and as light as legibility allows.
+- Posters in `references/` are brand reference only; never used as imagery.

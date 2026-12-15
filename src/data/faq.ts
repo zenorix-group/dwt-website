@@ -44,6 +44,6 @@ export const faq: FaqItem[] = [
     id: "contact",
     question: "How do I contact DWT?",
     answer:
-      "WhatsApp or call +91 85906 69614, email desertworld1310@gmail.com, or visit us at Welcome Plaza, Nellipuzha, Mannarkkad.",
+      "WhatsApp us on +91 99618 56581, call +91 85906 69614, email desertworld1310@gmail.com, or visit us at Welcome Plaza, Nellipuzha, Mannarkkad.",
   },
 ];

@@ -11,7 +11,7 @@ const serviceImage: Record<string, { key: string; position?: string }> = {
   "flights-domestic": { key: "card-wing" },
   train: { key: "card-train", position: "50% 70%" },
   bus: { key: "card-bus", position: "30% 50%" },
-  "tour-packages": { key: "tour-beach" },
+  "tour-packages": { key: "tour-burj", position: "50% 45%" },
   "visiting-visa": { key: "svc-visa", position: "70% 50%" },
   "visa-stamping": { key: "card-signing" },
   "saudi-vfs": { key: "card-application" },
@@ -77,7 +77,8 @@ export function ServiceCard({ service, n }: { service: Service; n: number }) {
           <span className="text-sm font-semibold text-brand-600">Enquire on WhatsApp</span>
           <span
             aria-hidden
-            className="inline-flex size-10 items-center justify-center rounded-full border border-brand-600/30 text-brand-600 transition-colors duration-300 group-hover:border-brand-600 group-hover:bg-brand-600 group-hover:text-white"
+            data-group
+            className="btn-fill inline-flex size-10 items-center justify-center rounded-full border border-brand-600/30 text-brand-600 transition-colors duration-300 group-hover:border-brand-600 [--fill:var(--color-brand-600)] [--fill-text:#fff]"
           >
             <ArrowUpRight className="size-4" strokeWidth={1.75} />
           </span>

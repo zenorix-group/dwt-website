@@ -106,7 +106,7 @@ export function Navigation({ page = "home" }: { page?: Page }) {
         aria-label="Primary"
         className={`container-content relative z-10 flex h-18 items-center justify-between lg:px-14 ${solid ? "" : "on-dark"}`}
       >
-        <a href={navHref("home", page)} className="relative z-10 shrink-0" aria-label="Desert World Travel and Tourism — home">
+        <a href={navHref("home", page)} className="relative z-10 shrink-0" aria-label="Desert World Travel and Tourism, home">
           <Logo variant={solid ? "navy" : "white"} className="h-10 w-auto lg:h-11" />
         </a>
 
@@ -150,8 +150,8 @@ export function Navigation({ page = "home" }: { page?: Page }) {
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
-            className={`relative z-10 inline-flex size-11 items-center justify-center rounded-full border transition-colors lg:hidden ${
-              solid ? "border-ink/20 text-ink" : "border-white/40 text-white"
+            className={`btn-fill relative z-10 inline-flex size-11 items-center justify-center rounded-full border lg:hidden ${
+              solid ? "border-ink/20 text-ink [--fill:var(--color-navy-900)]" : "border-white/40 text-white [--fill:#fff] [--fill-text:var(--color-navy-900)]"
             }`}
           >
             {open ? <X className="size-5" strokeWidth={1.5} /> : <Menu className="size-5" strokeWidth={1.5} />}

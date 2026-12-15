@@ -140,7 +140,7 @@ function CategorySection({ category, index }: { category: Category; index: numbe
                     </span>
                     <span className="mt-1.5 block text-ink-muted">{s.summary}</span>
                   </span>
-                  <span className="flex size-11 items-center justify-center rounded-full border border-line text-navy-900 transition-all duration-300 group-hover:border-[#25D366] group-hover:bg-[#25D366] group-hover:text-white">
+                  <span data-group className="btn-fill flex size-11 items-center justify-center rounded-full border border-line text-navy-900 transition-colors duration-300 group-hover:border-[#25D366] [--fill:#25D366] [--fill-text:#fff]">
                     <WhatsAppIcon className="size-4" color="currentColor" />
                     <span className="sr-only">Enquire on WhatsApp</span>
                   </span>
